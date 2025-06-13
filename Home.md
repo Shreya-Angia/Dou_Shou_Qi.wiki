@@ -1,6 +1,6 @@
 # DouShouQi Mythology
 ## Bienvenue sur le wiki !!! :)
-## :warning: le Wiki n'est pas encore accessible. Merci de votre compréhension.
+### :warning: Le Wiki n'est pas encore accessible. Merci de votre compréhension.
 
 ### Sommaire
 
